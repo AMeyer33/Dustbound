@@ -1,21 +1,30 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
-public class ButtonDetect : MonoBehaviour
+public class PressureButton : MonoBehaviour
 {
-    public float radius = 0.5f;
-    // Update is called once per frame
-    void FixedUpdate()
+    public bool IsPressed { get; private set; }
+    private int objectsOnButton = 0;
+
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        Collider2D hit = Physics2D.OverlapCircle(transform.position, radius);
-        if(hit != null && hit.CompareTag("buttonCollider"))
+        // Make sure your Player has the "Player" tag and your Box has the "Box" tag
+        if (other.CompareTag("Player") || other.CompareTag("Box"))
         {
-            Debug.Log("Buttton_Press_Method");
+            objectsOnButton++;
+            IsPressed = true;
         }
     }
-    public void OnDrawGizmosSelected()
+
+    private void OnTriggerExit2D(Collider2D other)
     {
-        Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(transform.position, radius);
+        if (other.CompareTag("Player") || other.CompareTag("Box"))
+        {
+            objectsOnButton--;
+            if (objectsOnButton <= 0)
+            {
+                objectsOnButton = 0;
+                IsPressed = false;
+            }
+        }
     }
 }
