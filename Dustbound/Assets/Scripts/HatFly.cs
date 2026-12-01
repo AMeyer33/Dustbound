@@ -69,16 +69,26 @@ public class HatFly : MonoBehaviour
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Rigidbody2D))]
 public class HatFly : MonoBehaviour
 {
+    [Header("Flight Settings")]
     public float flightSpeed = 6f;
+    public float flyScaleMultiplier = 1.25f; // Visual height while flying
+    public LayerMask jumpableLayer;          // Set to the same "Jumpable" layer as CowboyPlayerMovement
 
-    private Rigidbody rb;
+    private Rigidbody2D rb;
+    private CowboyPlayerMovement movementScript;
+    private SpriteRenderer spriteRenderer;
+    private Vector3 baseScale;
     private bool isFlying = false;
 
     void Start()
     {
-        rb = GetComponent<Rigidbody>();
+        rb = GetComponent<Rigidbody2D>();
+        movementScript = GetComponent<CowboyPlayerMovement>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        baseScale = transform.localScale;
     }
 
     void Update()
@@ -91,12 +101,22 @@ public class HatFly : MonoBehaviour
 
             if (isFlying)
             {
-                rb.useGravity = false;
-                rb.linearVelocity = Vector3.zero;
+                // Pause walking/jumping script so it doesn't overwrite velocity or scale
+                if (movementScript != null) movementScript.enabled = false;
+
+                rb.gravityScale = 0f;
+                rb.linearVelocity = Vector2.zero;
+                transform.localScale = baseScale * flyScaleMultiplier;
+                SetJumpableCollisions(ignore: true);
             }
             else
             {
-                rb.useGravity = true;
+                // Restore walking/jumping script when landing
+                rb.linearVelocity = Vector2.zero;
+                transform.localScale = baseScale;
+                SetJumpableCollisions(ignore: false);
+
+                if (movementScript != null) movementScript.enabled = true;
             }
         }
     }
@@ -127,9 +147,25 @@ public class HatFly : MonoBehaviour
                     vertical = -1f;
             }
 
-            Vector3 movement = new Vector3(horizontal, vertical, 0f).normalized;
+            if (spriteRenderer != null && horizontal != 0f)
+            {
+                spriteRenderer.flipX = horizontal < 0f;
+            }
 
+            Vector2 movement = new Vector2(horizontal, vertical).normalized;
             rb.linearVelocity = movement * flightSpeed;
+        }
+    }
+
+    private void SetJumpableCollisions(bool ignore)
+    {
+        int playerLayer = gameObject.layer;
+        for (int i = 0; i < 32; i++)
+        {
+            if ((jumpableLayer.value & (1 << i)) != 0)
+            {
+                Physics2D.IgnoreLayerCollision(playerLayer, i, ignore);
+            }
         }
     }
 }
