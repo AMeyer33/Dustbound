@@ -557,6 +557,7 @@ GameObject:
   - component: {fileID: 637949132}
   - component: {fileID: 637949131}
   - component: {fileID: 637949135}
+  - component: {fileID: 637949136}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -736,6 +737,19 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+--- !u!114 &637949136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 637949130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0966697cd66a024b935f04b2bcdfd71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HatFly
+  flightSpeed: 5
 --- !u!1 &775214122
 GameObject:
   m_ObjectHideFlags: 0
@@ -930,7 +944,7 @@ GameObject:
   - component: {fileID: 861601020}
   - component: {fileID: 861601019}
   - component: {fileID: 861601018}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Square
   m_TagString: Untagged
   m_Icon: {fileID: 0}
