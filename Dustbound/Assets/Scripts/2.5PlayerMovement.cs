@@ -9,9 +9,12 @@ public class CowboyPlayerMovement : MonoBehaviour
 
     [Header("2.5D Jump Settings")]
     public float jumpDuration = 0.45f;
-    public float jumpScaleMultiplier = 1.25f;     // Peak height scale while mid-air
+    public float jumpScaleMultiplier = 1.35f;     // Peak height scale while mid-air
     public float elevatedScaleMultiplier = 1.12f; // Subtle scale boost while standing on top of an object
-    public LayerMask jumpableLayer;               // Select ONLY "Jumpable" in the Inspector
+    
+    [Header("Elevation Layers")]
+    public LayerMask jumpableLayerLevel1; // Small rocks (reachable from ground)
+    public LayerMask jumpableLayerLevel2; // Big rocks (reachable ONLY from Level 1 rocks)
 
     private Rigidbody2D rb;
     private Collider2D playerCollider;
@@ -23,6 +26,7 @@ public class CowboyPlayerMovement : MonoBehaviour
     private float jumpTimer = 0f;
     private bool isJumping = false;
     private Collider2D standingOnObject = null; // Tracks the object you landed on
+    private int currentElevation = 0;          // 0 = Ground, 1 = Small Rock, 2 = Big Rock
 
     void Start()
     {
@@ -33,6 +37,7 @@ public class CowboyPlayerMovement : MonoBehaviour
         animator = GetComponent<Animator>();
 
         baseScale = transform.localScale;
+        UpdateElevationCollisions(0, false);
     }
 
     void Update()
@@ -59,7 +64,7 @@ public class CowboyPlayerMovement : MonoBehaviour
             animator.SetBool("isMoving", moveInput.sqrMagnitude > 0.01f);
         }
 
-        // 2. Start jump when Spacebar is pressed (works from ground OR while standing on an object)
+        // 2. Start jump when Spacebar is pressed
         if (Keyboard.current.spaceKey.wasPressedThisFrame && !isJumping)
         {
             StartJump();
@@ -86,7 +91,6 @@ public class CowboyPlayerMovement : MonoBehaviour
         // 4. Check if the player walked off the edge of the object they landed on
         else if (standingOnObject != null)
         {
-            // Check if player collider is still touching the object's bounds
             if (!playerCollider.bounds.Intersects(standingOnObject.bounds))
             {
                 StepOffObject();
@@ -103,49 +107,100 @@ public class CowboyPlayerMovement : MonoBehaviour
     {
         isJumping = true;
         jumpTimer = 0f;
-        SetJumpableCollisions(ignore: true);
+
+        // Unlock collisions for the current elevation AND one level higher
+        UpdateElevationCollisions(currentElevation, true);
     }
 
     void EndJump()
     {
         isJumping = false;
 
-        // Check if we landed on top of a Jumpable object's collider
-        Collider2D hit = Physics2D.OverlapBox(
+        // Check if we landed on a Level 2 (Big) rock first, then a Level 1 (Small) rock
+        Collider2D hitLevel2 = (currentElevation >= 1) ? Physics2D.OverlapBox(
             playerCollider.bounds.center,
             playerCollider.bounds.size * 0.8f,
             0f,
-            jumpableLayer
+            jumpableLayerLevel2
+        ) : null;
+
+        Collider2D hitLevel1 = Physics2D.OverlapBox(
+            playerCollider.bounds.center,
+            playerCollider.bounds.size * 0.8f,
+            0f,
+            jumpableLayerLevel1
         );
 
-        if (hit != null)
+        if (hitLevel2 != null)
         {
-            // Stay on top of this object! Keep its collision ignored and keep a slight elevated scale
-            standingOnObject = hit;
+            standingOnObject = hitLevel2;
+            currentElevation = 2;
+            transform.localScale = baseScale * (elevatedScaleMultiplier * 1.08f);
+            UpdateElevationCollisions(2, false);
+        }
+        else if (hitLevel1 != null)
+        {
+            standingOnObject = hitLevel1;
+            currentElevation = 1;
             transform.localScale = baseScale * elevatedScaleMultiplier;
+            UpdateElevationCollisions(1, false);
         }
         else
         {
             // Landed back on the sand floor
             standingOnObject = null;
+            currentElevation = 0;
             transform.localScale = baseScale;
-            SetJumpableCollisions(ignore: false);
+            UpdateElevationCollisions(0, false);
         }
     }
 
     void StepOffObject()
     {
+        // Check if stepping off a Big Rock onto a Small Rock underneath
+        if (currentElevation == 2)
+        {
+            Collider2D hitLevel1 = Physics2D.OverlapBox(
+                playerCollider.bounds.center,
+                playerCollider.bounds.size * 0.8f,
+                0f,
+                jumpableLayerLevel1
+            );
+
+            if (hitLevel1 != null)
+            {
+                standingOnObject = hitLevel1;
+                currentElevation = 1;
+                transform.localScale = baseScale * elevatedScaleMultiplier;
+                UpdateElevationCollisions(1, false);
+                return;
+            }
+        }
+
+        // Otherwise dropped all the way back to the ground
         standingOnObject = null;
+        currentElevation = 0;
         transform.localScale = baseScale;
-        SetJumpableCollisions(ignore: false);
+        UpdateElevationCollisions(0, false);
     }
 
-    void SetJumpableCollisions(bool ignore)
+    void UpdateElevationCollisions(int elevation, bool midAir)
+    {
+        // Level 1 (Small Rocks): Ignored if standing on Level 1/2 OR jumping from Ground
+        bool ignoreLevel1 = (elevation >= 1) || midAir;
+        SetLayerMaskCollision(jumpableLayerLevel1, ignoreLevel1);
+
+        // Level 2 (Big Rocks): Ignored ONLY if standing on Level 2 OR jumping from Level 1+
+        bool ignoreLevel2 = (elevation >= 2) || (midAir && elevation >= 1);
+        SetLayerMaskCollision(jumpableLayerLevel2, ignoreLevel2);
+    }
+
+    void SetLayerMaskCollision(LayerMask mask, bool ignore)
     {
         int playerLayer = gameObject.layer;
         for (int i = 0; i < 32; i++)
         {
-            if ((jumpableLayer.value & (1 << i)) != 0)
+            if ((mask.value & (1 << i)) != 0)
             {
                 Physics2D.IgnoreLayerCollision(playerLayer, i, ignore);
             }
