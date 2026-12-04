@@ -32,6 +32,52 @@ public class HatFly : MonoBehaviour
 
     void Update()
     {
+
+    }
+
+    public void EquipHat()
+    {
+        if (isFlying) return;
+
+        isFlying = true;
+
+        if (movementScript != null)
+            movementScript.enabled = false;
+
+        rb.gravityScale = 0f;
+        rb.linearVelocity = Vector2.zero;
+
+        transform.localScale = baseScale * flyScaleMultiplier;
+
+        if (spriteRenderer != null)
+            spriteRenderer.sortingOrder = baseSortingOrder + 1;
+
+        SetLayerCollisions(jumpableLayer, true);
+        SetLayerCollisions(hazardLayer, true);
+    }
+
+public void UnequipHat()
+    {   
+        if (!isFlying) return;
+
+        isFlying = false;
+
+        rb.linearVelocity = Vector2.zero;
+        transform.localScale = baseScale;
+
+        if (spriteRenderer != null)
+            spriteRenderer.sortingOrder = baseSortingOrder;
+
+        SetLayerCollisions(jumpableLayer, false);
+        SetLayerCollisions(hazardLayer, false);
+
+        if (movementScript != null)
+            movementScript.enabled = true;
+    }
+
+    /*
+    void Update()
+    {
         // Only allow flight if the player selected the Hat
         if (GameManager.Instance != null &&
             GameManager.Instance.selectedItem == "Hat" &&
@@ -69,6 +115,7 @@ public class HatFly : MonoBehaviour
             }
         }
     }
+    */
 
     void FixedUpdate()
     {
