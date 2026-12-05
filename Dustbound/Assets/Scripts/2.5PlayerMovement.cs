@@ -28,7 +28,9 @@ public class CowboyPlayerMovement : MonoBehaviour
     private bool isJumping = false;
     private Collider2D standingOnObject = null; // Tracks the object you landed on
     private int currentElevation = 0;          // 0 = Ground, 1 = Small Rock, 2 = Big Rock
-
+    public int CurrentElevation => currentElevation;
+    public bool IsJumping => isJumping;
+    
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();

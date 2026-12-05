@@ -3238,7 +3238,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2395068827286887499, guid: 76f8ebc83074f4042aca5e1cfe1a3883, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3365,7 +3365,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.12167758}
+  m_Offset: {x: 0, y: -0.08574613}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3375,7 +3375,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.48, y: 0.1459673}
+  m_Size: {x: 0.48, y: 0.2178302}
   m_EdgeRadius: 0
 --- !u!114 &995826453
 MonoBehaviour:
@@ -5485,9 +5485,9 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 5
-  m_AngularDamping: 10
+  m_Mass: 5
+  m_LinearDamping: 13
+  m_AngularDamping: 15
   m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -5499,7 +5499,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &1396108582
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5574,7 +5574,7 @@ GameObject:
   - component: {fileID: 1459479286}
   - component: {fileID: 1459479287}
   m_Layer: 10
-  m_Name: buildings_0
+  m_Name: redBuilding
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5730,6 +5730,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RockOverlap
   player: {fileID: 1822656018}
   buttonSprite: {fileID: 0}
+--- !u!1 &1510547221 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8625224870275390753, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
+  m_PrefabInstance: {fileID: 218620084873282796}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1752246433
 GameObject:
   m_ObjectHideFlags: 0
@@ -5963,6 +5968,21 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8277990722077780519, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
   m_PrefabInstance: {fileID: 218620084873282796}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1822656026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1510547221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d27876347bfcabb45be7aca2cacfea06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootprintSpawner
+  footprintPrefab: {fileID: 3005160914932634639, guid: fa637f7f4805e8549a209d86113c908a, type: 3}
+  stepDistance: 0.45
+  footOffset: {x: 0, y: -0.01}
 --- !u!1 &1887151097
 GameObject:
   m_ObjectHideFlags: 0
@@ -6512,6 +6532,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5142317450842353151, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
+      propertyPath: m_Size.y
+      value: 0.87946224
+      objectReference: {fileID: 0}
+    - target: {fileID: 5142317450842353151, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.12388444
+      objectReference: {fileID: 0}
     - target: {fileID: 8277990722077780519, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.21
@@ -6559,7 +6587,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8625224870275390753, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1822656026}
   m_SourcePrefab: {fileID: 100100000, guid: 7c3521d9ed2571e46ac3fb97f31aa5db, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
