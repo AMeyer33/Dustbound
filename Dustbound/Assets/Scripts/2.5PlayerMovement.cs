@@ -11,7 +11,7 @@ public class CowboyPlayerMovement : MonoBehaviour
     public float jumpDuration = 0.45f;
     public float jumpScaleMultiplier = 1.35f;     // Peak height scale while mid-air
     public float elevatedScaleMultiplier = 1.12f; // Subtle scale boost while standing on top of an object
-    
+
     [Header("Elevation Layers")]
     public LayerMask jumpableLayerLevel1; // Small rocks (reachable from ground)
     public LayerMask jumpableLayerLevel2; // Big rocks (reachable ONLY from Level 1 rocks)
@@ -22,6 +22,7 @@ public class CowboyPlayerMovement : MonoBehaviour
     private Animator animator;
 
     private Vector2 moveInput;
+    private Vector2 lastMoveDir = new Vector2(0f, -1f); // Default facing Down
     private Vector3 baseScale;
     private float jumpTimer = 0f;
     private bool isJumping = false;
@@ -38,6 +39,7 @@ public class CowboyPlayerMovement : MonoBehaviour
 
         baseScale = transform.localScale;
         UpdateElevationCollisions(0, false);
+        SyncAnimator();
     }
 
     void Update()
@@ -53,15 +55,29 @@ public class CowboyPlayerMovement : MonoBehaviour
         if (Keyboard.current.wKey.isPressed) y += 1f;
 
         moveInput = new Vector2(x, y).normalized;
+        bool movingDownLeft = (x < 0f) && (y < 0f);
 
-        if (spriteRenderer != null && x != 0f)
+        // Remember the last direction moved so Idle and stationary jumps keep facing it
+        if (moveInput.sqrMagnitude > 0.01f)
         {
-            spriteRenderer.flipX = x < 0f;
+            if (movingDownLeft)
+            {
+                lastMoveDir = new Vector2(0f, -1f);
+            }
+            else if (Mathf.Abs(x) >= Mathf.Abs(y))
+            {
+                lastMoveDir = new Vector2(Mathf.Sign(x), 0f);
+            }
+            else
+            {
+                lastMoveDir = new Vector2(0f, Mathf.Sign(y));
+            }
         }
 
-        if (animator != null)
+        // Flip only when moving diagonally down-left so the slightly right-facing Down sprite faces left
+        if (spriteRenderer != null)
         {
-            animator.SetBool("isMoving", moveInput.sqrMagnitude > 0.01f);
+            spriteRenderer.flipX = movingDownLeft;
         }
 
         // 2. Start jump when Spacebar is pressed
@@ -96,6 +112,8 @@ public class CowboyPlayerMovement : MonoBehaviour
                 StepOffObject();
             }
         }
+
+        SyncAnimator();
     }
 
     void FixedUpdate()
@@ -103,10 +121,33 @@ public class CowboyPlayerMovement : MonoBehaviour
         rb.linearVelocity = moveInput * moveSpeed;
     }
 
+    void SyncAnimator()
+    {
+        if (animator == null) return;
+
+        bool isMoving = moveInput.sqrMagnitude > 0.01f;
+
+        animator.SetFloat("MoveX", lastMoveDir.x);
+        animator.SetFloat("MoveY", lastMoveDir.y);
+        animator.SetBool("IsMoving", isMoving);
+        animator.SetBool("IsJumping", isJumping);
+    }
+
     void StartJump()
     {
         isJumping = true;
         jumpTimer = 0f;
+
+        // Ensure direction is synced immediately when jumping while holding a direction key
+        if (moveInput.sqrMagnitude > 0.01f)
+        {
+            if (Mathf.Abs(moveInput.x) >= Mathf.Abs(moveInput.y))
+                lastMoveDir = new Vector2(Mathf.Sign(moveInput.x), 0f);
+            else
+                lastMoveDir = new Vector2(0f, Mathf.Sign(moveInput.y));
+        }
+
+        SyncAnimator();
 
         // Unlock collisions for the current elevation AND one level higher
         UpdateElevationCollisions(currentElevation, true);
