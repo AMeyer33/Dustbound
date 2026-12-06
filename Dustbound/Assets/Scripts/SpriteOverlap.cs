@@ -1,9 +1,9 @@
 using UnityEngine;
 
-public class RockOverlap : MonoBehaviour
+public class SpriteOverlap : MonoBehaviour
 {
     public Transform player;
-    public SpriteRenderer buttonSprite; // Drag the button on this rock here
+    public SpriteRenderer overlapSprite; // Drag the overlapping object on this rock/object here
 
     private SpriteRenderer rockSprite;
     private SpriteRenderer playerSprite;
@@ -24,8 +24,8 @@ public class RockOverlap : MonoBehaviour
 
         if (player.position.y > transform.position.y && !isJumpingOverRock)
         {
-            // Player is behind the rock:
-            // Rock is 1 step above player, Button is 1 step above rock
+            // Player is behind the rock/object:
+            // Rock is 1 step above player, Button is 1 step above rock/object
             rockSprite.sortingOrder = playerSprite.sortingOrder + 1;
         }
         else
@@ -35,10 +35,10 @@ public class RockOverlap : MonoBehaviour
             rockSprite.sortingOrder = playerSprite.sortingOrder - 2;
         }
 
-        // Always keep the button 1 step above the rock
-        if (buttonSprite != null)
+        // Always keep the overlapping sprite 1 step above the rock/object
+        if (overlapSprite != null)
         {
-            buttonSprite.sortingOrder = rockSprite.sortingOrder + 1;
+            overlapSprite.sortingOrder = rockSprite.sortingOrder + 1;
         }
     }
 }
