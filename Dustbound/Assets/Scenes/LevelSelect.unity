@@ -5232,15 +5232,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1650488980}
-        m_TargetAssemblyTypeName: ChangeScenes, Assembly-CSharp
-        m_MethodName: GotoSceneLevel2
-        m_Mode: 1
+        m_TargetAssemblyTypeName: LevelButtonHelper, Assembly-CSharp
+        m_MethodName: SelectLevel
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Level2
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!1 &171723836
@@ -6320,15 +6320,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1650488980}
-        m_TargetAssemblyTypeName: ChangeScenes, Assembly-CSharp
-        m_MethodName: GotoSceneLevel3
-        m_Mode: 1
+        m_TargetAssemblyTypeName: LevelButtonHelper, Assembly-CSharp
+        m_MethodName: SelectLevel
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Level3
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!61 &733196359
@@ -6608,15 +6608,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1650488980}
-        m_TargetAssemblyTypeName: ChangeScenes, Assembly-CSharp
-        m_MethodName: GotoSceneBossLevel
-        m_Mode: 1
+        m_TargetAssemblyTypeName: LevelButtonHelper, Assembly-CSharp
+        m_MethodName: SelectLevel
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: BossLevel
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!61 &883979014
@@ -6802,6 +6802,75 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 891936574}
   m_CullTransparentMesh: 1
+--- !u!1001 &959067416
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 683752879173050499, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_Name
+      value: MainCharacter
+      objectReference: {fileID: 0}
+    - target: {fileID: 1440031053304057636, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4379174458389750605, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.5790148
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.19619
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4783353544646943139, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5955846405199744334, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
 --- !u!1 &1011882501
 GameObject:
   m_ObjectHideFlags: 0
@@ -11962,15 +12031,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1650488980}
-        m_TargetAssemblyTypeName: ChangeScenes, Assembly-CSharp
-        m_MethodName: GotoSceneMinibossLevel
-        m_Mode: 1
+        m_TargetAssemblyTypeName: LevelButtonHelper, Assembly-CSharp
+        m_MethodName: SelectLevel
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: MinibossLevel
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!61 &1294740641
@@ -12019,6 +12088,52 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1297220045
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1297220047}
+  - component: {fileID: 1297220046}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1297220046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297220045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b28868223f1342f438394baf98039c48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  selectedLevel: 
+  selectedItem: 
+--- !u!4 &1297220047
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297220045}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1017.3199, y: 458.061, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1323109897
 GameObject:
   m_ObjectHideFlags: 0
@@ -12103,19 +12218,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1323109900}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1650488980}
-        m_TargetAssemblyTypeName: ChangeScenes, Assembly-CSharp
-        m_MethodName: GotoSceneLevel1
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1323109900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12214,7 +12317,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ButtonTrigger
   onButtonPressed:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1650488980}
+        m_TargetAssemblyTypeName: LevelButtonHelper, Assembly-CSharp
+        m_MethodName: SelectLevel
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Level1
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1389808842
 GameObject:
   m_ObjectHideFlags: 0
@@ -12667,7 +12782,7 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0}
     oldSize: {x: 1.36, y: 1.93}
     newSize: {x: 1.36, y: 1.93}
     adaptiveTilingThreshold: 0.5
@@ -13233,9 +13348,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1650488975}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3c5f6adef0d6e6f44bc47755b9a4460c, type: 3}
+  m_Script: {fileID: 11500000, guid: 66ae0d9ea5eabd14f9bf9e3f8c091663, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ChangeScenes
+  m_EditorClassIdentifier: Assembly-CSharp::LevelButtonHelper
 --- !u!1 &1854801515
 GameObject:
   m_ObjectHideFlags: 0
@@ -13773,3 +13888,5 @@ SceneRoots:
   - {fileID: 1437251171}
   - {fileID: 4829110}
   - {fileID: 1077152377}
+  - {fileID: 1297220047}
+  - {fileID: 959067416}
