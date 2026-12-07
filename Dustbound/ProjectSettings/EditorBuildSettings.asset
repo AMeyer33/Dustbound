@@ -32,5 +32,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Question.unity
     guid: e43aa4d6b12841d4f838c0ec7f46ba36
+  - enabled: 1
+    path: Assets/Scenes/ItemSelect.unity
+    guid: 176e9dd650f1e124298131307dd630b8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
