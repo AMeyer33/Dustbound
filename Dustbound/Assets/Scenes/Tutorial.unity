@@ -394,8 +394,8 @@ Transform:
   m_GameObject: {fileID: 87720058}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.11, y: 0.983, z: 0}
-  m_LocalScale: {x: 2.02598, y: 1.0594685, z: 1}
+  m_LocalPosition: {x: 0.007, y: 1.761, z: 0}
+  m_LocalScale: {x: 2.1333568, y: 2.0319545, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1173882107}
@@ -648,7 +648,7 @@ GameObject:
   - component: {fileID: 236059956}
   - component: {fileID: 236059959}
   - component: {fileID: 236059958}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Rock1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -704,7 +704,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1978397968, guid: b9ac80938a08fbc43a7ad395347ec398, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a886625828101c8498bcb3ea59a58a18, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -724,7 +724,7 @@ Transform:
   m_GameObject: {fileID: 236059955}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.7, y: 3.04, z: 0}
+  m_LocalPosition: {x: -4.68, y: 2.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -778,17 +778,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.034429073, y: -0.3442927}
+  m_Offset: {x: -0.043176413, y: 0.33198476}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.9, y: 1.2}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 2, y: 2}
     newSize: {x: 0.9, y: 1.2}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5098009, y: 0.51141465}
+  m_Size: {x: 0.7980504, y: 0.4892416}
   m_EdgeRadius: 0
 --- !u!1 &285763432
 GameObject:
@@ -849,7 +849,7 @@ TilemapRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 737d0be1d6dc9634ea37c52e4ba50b96, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12016,7 +12016,7 @@ GameObject:
   - component: {fileID: 729769438}
   - component: {fileID: 729769439}
   - component: {fileID: 729769440}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: ShakingBarrel2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12250,7 +12250,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 495198662, guid: b9ac80938a08fbc43a7ad395347ec398, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b00878184a62dd84e8c873abaff3ee70, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12270,8 +12270,8 @@ Transform:
   m_GameObject: {fileID: 748272486}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.47, y: -2.9, z: 0}
-  m_LocalScale: {x: 2.9613, y: 3.2215, z: 1}
+  m_LocalPosition: {x: 0.43, y: -2.39, z: 0}
+  m_LocalScale: {x: 0.64714056, y: 0.68317187, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -12314,7 +12314,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 0.6, y: 0.4}
+    oldSize: {x: 2, y: 2}
     newSize: {x: 0.6, y: 0.4}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12322,12 +12322,15 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.012124747, y: 0.15785155}
-      - {x: -0.114192456, y: 0.13537697}
+    - - {x: -0.15495045, y: 0.7698189}
+      - {x: -0.49376574, y: 0.5449362}
+      - {x: -0.54964167, y: 0.32013592}
+      - {x: -0.21001267, y: 0.0905083}
       - {x: -0.17687741, y: -0.0048161075}
-      - {x: 0.18211669, y: 0.007224124}
-      - {x: 0.14350367, y: 0.15227896}
-      - {x: 0.05457698, y: 0.26838225}
+      - {x: 0.1593669, y: 0.18739983}
+      - {x: 0.42426616, y: 0.29346}
+      - {x: 0.44954157, y: 0.5446888}
+      - {x: -0.028971728, y: 0.9467444}
   m_UseDelaunayMesh: 1
 --- !u!114 &748272491
 MonoBehaviour:
@@ -12725,6 +12728,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ghost1
       objectReference: {fileID: 0}
+    - target: {fileID: 4368572760619712247, guid: 87e89ed5d2a258548904d7b0bc46c464, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8658058475809573754, guid: 87e89ed5d2a258548904d7b0bc46c464, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -12970,7 +12977,7 @@ GameObject:
   - component: {fileID: 1078961301}
   - component: {fileID: 1078961300}
   - component: {fileID: 1078961304}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Slime_Spiked1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13373,7 +13380,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1642097382, guid: b9ac80938a08fbc43a7ad395347ec398, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5e2a90a92e62ff548989081721d0d37d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -13393,8 +13400,8 @@ Transform:
   m_GameObject: {fileID: 1173882105}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.28, y: -2.55, z: 0}
-  m_LocalScale: {x: 1.5103, y: 2.6907, z: 1}
+  m_LocalPosition: {x: 3.6717, y: -2.55, z: 0}
+  m_LocalScale: {x: 1.2824908, y: 1.2739792, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 87720060}
@@ -13452,7 +13459,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 1.6, y: 1.25}
+    oldSize: {x: 4, y: 4}
     newSize: {x: 1.6, y: 1.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -13460,18 +13467,25 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.12140185, y: 1.1269633}
-      - {x: -0.20125175, y: 0.5613395}
-      - {x: -0.768581, y: 0.41432005}
-      - {x: -0.6033956, y: 0.18187767}
-      - {x: -0.3920713, y: 0.154992}
+    - - {x: 0.47574446, y: 2.0759087}
+      - {x: 0.013953775, y: 2.0482647}
+      - {x: -0.3078376, y: 1.9729426}
+      - {x: -0.95128983, y: 1.9261763}
+      - {x: -1.4930516, y: 1.4589782}
+      - {x: -1.7198557, y: 0.6529987}
+      - {x: -1.3586788, y: 0.32196307}
+      - {x: -1.0585771, y: 0.24692082}
+      - {x: -0.556652, y: 0.11129396}
+      - {x: -0.38038546, y: 0.049116142}
       - {x: -0.27500087, y: 0.08484122}
       - {x: -0.09421286, y: -0.03879241}
       - {x: 0.36956698, y: -0.030221052}
-      - {x: 0.58881724, y: 0.20292944}
-      - {x: 0.6721146, y: 0.31919843}
-      - {x: 0.6809993, y: 0.4456804}
-      - {x: 0.37222075, y: 0.54237103}
+      - {x: 0.6526585, y: 0.13092324}
+      - {x: 1.0343776, y: 0.3662543}
+      - {x: 1.3054575, y: 0.39613417}
+      - {x: 1.5066265, y: 0.6416421}
+      - {x: 1.5215456, y: 1.1250763}
+      - {x: 1.1097014, y: 1.7700901}
   m_UseDelaunayMesh: 1
 --- !u!1 &1195999776
 GameObject:
@@ -13622,7 +13636,7 @@ GameObject:
   - component: {fileID: 1286132358}
   - component: {fileID: 1286132361}
   - component: {fileID: 1286132360}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Rock2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13678,7 +13692,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1701534586, guid: b9ac80938a08fbc43a7ad395347ec398, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0cb02f06cc8873d458e3fece78ac38fd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -13752,17 +13766,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.08433199, y: -0.21504655}
+  m_Offset: {x: 0.095418215, y: 0.2505871}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.45, y: 0.85}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 2, y: 2}
     newSize: {x: 1.45, y: 0.85}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.994606, y: 0.4199069}
+  m_Size: {x: 1.3715472, y: 0.37556052}
   m_EdgeRadius: 0
 --- !u!1 &1292279051
 GameObject:
@@ -14923,7 +14937,7 @@ GameObject:
   - component: {fileID: 1563602572}
   - component: {fileID: 1563602571}
   - component: {fileID: 1563602570}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: ShakingBarrel1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15571,7 +15585,7 @@ GameObject:
   - component: {fileID: 1887151101}
   - component: {fileID: 1887151100}
   - component: {fileID: 1887151099}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Slime_Spiked2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16290,6 +16304,10 @@ PrefabInstance:
     - target: {fileID: 4368572760619712247, guid: 87e89ed5d2a258548904d7b0bc46c464, type: 3}
       propertyPath: m_Name
       value: Ghost2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4368572760619712247, guid: 87e89ed5d2a258548904d7b0bc46c464, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8658058475809573754, guid: 87e89ed5d2a258548904d7b0bc46c464, type: 3}
       propertyPath: m_SortingOrder
