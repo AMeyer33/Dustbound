@@ -11823,8 +11823,8 @@ MonoBehaviour:
   fadeInDuration: 1.2
   fadeOutDistance: 3
   randomInitialDelay: 1
-  minSpawnInterval: 8
-  maxSpawnInterval: 18
+  minSpawnInterval: 30
+  maxSpawnInterval: 120
   minSpawnY: -3
   maxSpawnY: 3
   minPlanetDiameter: 6
