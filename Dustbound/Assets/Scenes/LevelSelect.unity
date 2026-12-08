@@ -5279,6 +5279,7 @@ MonoBehaviour:
   - {fileID: 1879621202}
   - {fileID: 1126301552}
   - {fileID: 2119162679}
+  playerAnimator: {fileID: 663530148}
   moveSpeed: 4
 --- !u!4 &171723838
 Transform:
@@ -6089,6 +6090,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &663530148 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 7339190852714805698, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+  m_PrefabInstance: {fileID: 959067416}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &704733002
 GameObject:
   m_ObjectHideFlags: 0
@@ -6814,9 +6820,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: MainCharacter
       objectReference: {fileID: 0}
+    - target: {fileID: 683752879173050499, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1440031053304057636, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4379174458389750605, guid: a9c68b607ae4a8a429eba36583688c6d, type: 3}
       propertyPath: m_Enabled
@@ -12719,7 +12729,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -936739206684328659, guid: cbff386e0cb7f744fb60f9f0a34f0881, type: 3}
+  m_Sprite: {fileID: 6541584838151716300, guid: e22b9b574d2795947a22e6738c01988d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12783,7 +12793,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 1.36, y: 1.93}
+    oldSize: {x: 1.9, y: 1.7}
     newSize: {x: 1.36, y: 1.93}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

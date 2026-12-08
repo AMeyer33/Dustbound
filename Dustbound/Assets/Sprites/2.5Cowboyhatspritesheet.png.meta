@@ -1,0 +1,1378 @@
+fileFormatVersion: 2
+guid: 7e1c63f67ffac3f45a04786c431a747a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8699058611041998423
+    second: 2.5Cowboyhatspritesheet_0
+  - first:
+      213: 7103542879366474971
+    second: 2.5Cowboyhatspritesheet_1
+  - first:
+      213: 3413107955020796787
+    second: 2.5Cowboyhatspritesheet_2
+  - first:
+      213: 6190769582860476057
+    second: 2.5Cowboyhatspritesheet_3
+  - first:
+      213: -142902179657066236
+    second: 2.5Cowboyhatspritesheet_4
+  - first:
+      213: -6875576948530392243
+    second: 2.5Cowboyhatspritesheet_5
+  - first:
+      213: -1825498120386118258
+    second: 2.5Cowboyhatspritesheet_6
+  - first:
+      213: -4920152203504871851
+    second: 2.5Cowboyhatspritesheet_7
+  - first:
+      213: -9160525276578737603
+    second: 2.5Cowboyhatspritesheet_8
+  - first:
+      213: 7893154966584676149
+    second: 2.5Cowboyhatspritesheet_9
+  - first:
+      213: 731484479374522511
+    second: 2.5Cowboyhatspritesheet_10
+  - first:
+      213: 4480523330190988479
+    second: 2.5Cowboyhatspritesheet_11
+  - first:
+      213: 8731400076052177488
+    second: 2.5Cowboyhatspritesheet_12
+  - first:
+      213: 6239344039557549957
+    second: 2.5Cowboyhatspritesheet_13
+  - first:
+      213: 3746545471014805889
+    second: 2.5Cowboyhatspritesheet_14
+  - first:
+      213: -3942784731239656769
+    second: 2.5Cowboyhatspritesheet_15
+  - first:
+      213: -1239880081429571113
+    second: 2.5Cowboyhatspritesheet_16
+  - first:
+      213: 6286899993876915610
+    second: 2.5Cowboyhatspritesheet_17
+  - first:
+      213: 3978666654161482802
+    second: 2.5Cowboyhatspritesheet_18
+  - first:
+      213: 7411079635651856969
+    second: 2.5Cowboyhatspritesheet_19
+  - first:
+      213: -8349458001478540628
+    second: 2.5Cowboyhatspritesheet_20
+  - first:
+      213: 4649705881127374641
+    second: 2.5Cowboyhatspritesheet_21
+  - first:
+      213: -8080197328185351755
+    second: 2.5Cowboyhatspritesheet_22
+  - first:
+      213: 4455192006383439227
+    second: 2.5Cowboyhatspritesheet_23
+  - first:
+      213: 8173332177241948866
+    second: 2.5Cowboyhatspritesheet_24
+  - first:
+      213: 8311970076029099996
+    second: 2.5Cowboyhatspritesheet_25
+  - first:
+      213: -8369211962215752517
+    second: 2.5Cowboyhatspritesheet_26
+  - first:
+      213: 4739149367722868224
+    second: 2.5Cowboyhatspritesheet_27
+  - first:
+      213: -3701142650623952439
+    second: 2.5Cowboyhatspritesheet_28
+  - first:
+      213: -2237484227903501198
+    second: 2.5Cowboyhatspritesheet_29
+  - first:
+      213: 4936637728466252903
+    second: 2.5Cowboyhatspritesheet_30
+  - first:
+      213: -4816305845651846108
+    second: 2.5Cowboyhatspritesheet_31
+  - first:
+      213: 702766974194209722
+    second: 2.5Cowboyhatspritesheet_32
+  - first:
+      213: -2700689505924955388
+    second: 2.5Cowboyhatspritesheet_33
+  - first:
+      213: 3340005473321539404
+    second: 2.5Cowboyhatspritesheet_34
+  - first:
+      213: -3311365134796745062
+    second: 2.5Cowboyhatspritesheet_35
+  - first:
+      213: -3113845947886351245
+    second: 2.5Cowboyhatspritesheet_36
+  - first:
+      213: 1817175042608817330
+    second: 2.5Cowboyhatspritesheet_37
+  - first:
+      213: 3114226265621252967
+    second: 2.5Cowboyhatspritesheet_38
+  - first:
+      213: 4623663440680405891
+    second: 2.5Cowboyhatspritesheet_39
+  - first:
+      213: 4984062104792503659
+    second: 2.5Cowboyhatspritesheet_40
+  - first:
+      213: 3988278328334922473
+    second: 2.5Cowboyhatspritesheet_41
+  - first:
+      213: 9056809863927088301
+    second: 2.5Cowboyhatspritesheet_42
+  - first:
+      213: 7534862039255580699
+    second: 2.5Cowboyhatspritesheet_43
+  - first:
+      213: 9187647029913843658
+    second: 2.5Cowboyhatspritesheet_44
+  - first:
+      213: -843422401887022670
+    second: 2.5Cowboyhatspritesheet_45
+  - first:
+      213: 85864876752950590
+    second: 2.5Cowboyhatspritesheet_46
+  - first:
+      213: -7439052029333843599
+    second: 2.5Cowboyhatspritesheet_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 849
+        width: 98
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9e988684cb64780800000000000000
+      internalID: -8699058611041998423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 850
+        width: 96
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdce463dc9ad49260800000000000000
+      internalID: 7103542879366474971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 850
+        width: 96
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37313170a9bcd5f20800000000000000
+      internalID: 3413107955020796787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 851
+        width: 95
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e11b0b2280ae550800000000000000
+      internalID: 6190769582860476057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 849
+        width: 96
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40959e7893f440ef0800000000000000
+      internalID: -142902179657066236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 851
+        width: 91
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d435bf4913b0590a0800000000000000
+      internalID: -6875576948530392243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 851
+        width: 93
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dfd34a1278aa6e0800000000000000
+      internalID: -1825498120386118258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 851
+        width: 94
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5569c3593ab18bbb0800000000000000
+      internalID: -4920152203504871851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 675
+        width: 99
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d329985abc64fd080800000000000000
+      internalID: -9160525276578737603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 677
+        width: 100
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fc3645f9e1a8d60800000000000000
+      internalID: 7893154966584676149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 677
+        width: 92
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8874d72241c62a00800000000000000
+      internalID: 731484479374522511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 676
+        width: 92
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb452efda340e2e30800000000000000
+      internalID: 4480523330190988479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 679
+        width: 96
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052a8e4bb1a2c2970800000000000000
+      internalID: 8731400076052177488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 676
+        width: 91
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4745b85a969650800000000000000
+      internalID: 6239344039557549957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 677
+        width: 95
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181afae71476ef330800000000000000
+      internalID: 3746545471014805889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 675
+        width: 95
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb250ac3d2a6849c0800000000000000
+      internalID: -3942784731239656769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 520
+        width: 112
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9de4692af0bcee0800000000000000
+      internalID: -1239880081429571113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 520
+        width: 106
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9560792c3e8f3750800000000000000
+      internalID: 6286899993876915610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 524
+        width: 104
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234bcf8fd30173730800000000000000
+      internalID: 3978666654161482802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 520
+        width: 106
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a092db9a179d660800000000000000
+      internalID: 7411079635651856969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 524
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca224da5f24c02c80800000000000000
+      internalID: -8349458001478540628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 516
+        width: 100
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f44aa1dd2178040800000000000000
+      internalID: 4649705881127374641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 524
+        width: 100
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1a37a375f5ddf80800000000000000
+      internalID: -8080197328185351755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 524
+        width: 108
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d05a2768504dd30800000000000000
+      internalID: 4455192006383439227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 355
+        width: 110
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2c6cf9f428d6170800000000000000
+      internalID: 8173332177241948866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 355
+        width: 107
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf1465debc0a5370800000000000000
+      internalID: 8311970076029099996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 361
+        width: 104
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc1e26ff069adb80800000000000000
+      internalID: -8369211962215752517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 357
+        width: 96
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e73a8ad37d4c140800000000000000
+      internalID: 4739149367722868224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 353
+        width: 99
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9f2866e56e2acc0800000000000000
+      internalID: -3701142650623952439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 360
+        width: 99
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cc54d03fbd2f0e0800000000000000
+      internalID: -2237484227903501198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 356
+        width: 102
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764b50ecbd5728440800000000000000
+      internalID: 4936637728466252903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 361
+        width: 108
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cc84ce95b092db0800000000000000
+      internalID: -4816305845651846108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 184
+        width: 100
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d8b0f6dab0c900800000000000000
+      internalID: 702766974194209722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 184
+        width: 100
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403c7b60439358ad0800000000000000
+      internalID: -2700689505924955388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 185
+        width: 96
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47d03928451a5e20800000000000000
+      internalID: 3340005473321539404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 186
+        width: 96
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9693da44faab02d0800000000000000
+      internalID: -3311365134796745062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 186
+        width: 96
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cc1f6bb9569c4d0800000000000000
+      internalID: -3113845947886351245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 186
+        width: 98
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4676dc217e73910800000000000000
+      internalID: 1817175042608817330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 187
+        width: 96
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bcb88e944f73b20800000000000000
+      internalID: 3114226265621252967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 189
+        width: 94
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b47bee66d8a2040800000000000000
+      internalID: 4623663440680405891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 26
+        width: 100
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6594aed312fa2540800000000000000
+      internalID: 4984062104792503659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 26
+        width: 104
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2bac14206395730800000000000000
+      internalID: 3988278328334922473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 26
+        width: 94
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4c0a1169040bd70800000000000000
+      internalID: 9056809863927088301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 26
+        width: 96
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1087617a15319860800000000000000
+      internalID: 7534862039255580699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 26
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7ffa3ab44118f70800000000000000
+      internalID: 9187647029913843658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 26
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1daeb4bcf8b44f0800000000000000
+      internalID: -843422401887022670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 26
+        width: 95
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35da8586ad013100800000000000000
+      internalID: 85864876752950590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 2.5Cowboyhatspritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 26
+        width: 94
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17158e5d79d23c890800000000000000
+      internalID: -7439052029333843599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      2.5Cowboyhatspritesheet_0: -8699058611041998423
+      2.5Cowboyhatspritesheet_1: 7103542879366474971
+      2.5Cowboyhatspritesheet_10: 731484479374522511
+      2.5Cowboyhatspritesheet_11: 4480523330190988479
+      2.5Cowboyhatspritesheet_12: 8731400076052177488
+      2.5Cowboyhatspritesheet_13: 6239344039557549957
+      2.5Cowboyhatspritesheet_14: 3746545471014805889
+      2.5Cowboyhatspritesheet_15: -3942784731239656769
+      2.5Cowboyhatspritesheet_16: -1239880081429571113
+      2.5Cowboyhatspritesheet_17: 6286899993876915610
+      2.5Cowboyhatspritesheet_18: 3978666654161482802
+      2.5Cowboyhatspritesheet_19: 7411079635651856969
+      2.5Cowboyhatspritesheet_2: 3413107955020796787
+      2.5Cowboyhatspritesheet_20: -8349458001478540628
+      2.5Cowboyhatspritesheet_21: 4649705881127374641
+      2.5Cowboyhatspritesheet_22: -8080197328185351755
+      2.5Cowboyhatspritesheet_23: 4455192006383439227
+      2.5Cowboyhatspritesheet_24: 8173332177241948866
+      2.5Cowboyhatspritesheet_25: 8311970076029099996
+      2.5Cowboyhatspritesheet_26: -8369211962215752517
+      2.5Cowboyhatspritesheet_27: 4739149367722868224
+      2.5Cowboyhatspritesheet_28: -3701142650623952439
+      2.5Cowboyhatspritesheet_29: -2237484227903501198
+      2.5Cowboyhatspritesheet_3: 6190769582860476057
+      2.5Cowboyhatspritesheet_30: 4936637728466252903
+      2.5Cowboyhatspritesheet_31: -4816305845651846108
+      2.5Cowboyhatspritesheet_32: 702766974194209722
+      2.5Cowboyhatspritesheet_33: -2700689505924955388
+      2.5Cowboyhatspritesheet_34: 3340005473321539404
+      2.5Cowboyhatspritesheet_35: -3311365134796745062
+      2.5Cowboyhatspritesheet_36: -3113845947886351245
+      2.5Cowboyhatspritesheet_37: 1817175042608817330
+      2.5Cowboyhatspritesheet_38: 3114226265621252967
+      2.5Cowboyhatspritesheet_39: 4623663440680405891
+      2.5Cowboyhatspritesheet_4: -142902179657066236
+      2.5Cowboyhatspritesheet_40: 4984062104792503659
+      2.5Cowboyhatspritesheet_41: 3988278328334922473
+      2.5Cowboyhatspritesheet_42: 9056809863927088301
+      2.5Cowboyhatspritesheet_43: 7534862039255580699
+      2.5Cowboyhatspritesheet_44: 9187647029913843658
+      2.5Cowboyhatspritesheet_45: -843422401887022670
+      2.5Cowboyhatspritesheet_46: 85864876752950590
+      2.5Cowboyhatspritesheet_47: -7439052029333843599
+      2.5Cowboyhatspritesheet_5: -6875576948530392243
+      2.5Cowboyhatspritesheet_6: -1825498120386118258
+      2.5Cowboyhatspritesheet_7: -4920152203504871851
+      2.5Cowboyhatspritesheet_8: -9160525276578737603
+      2.5Cowboyhatspritesheet_9: 7893154966584676149
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
