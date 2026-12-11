@@ -11,7 +11,7 @@ public class Hazard : MonoBehaviour
             RestartLevel();
         }
     }
-
+    
     // Physical collision detection (when "Is Trigger" is unchecked)
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -20,7 +20,7 @@ public class Hazard : MonoBehaviour
             RestartLevel();
         }
     }
-
+    
     private void RestartLevel()
     {
         // Reloads the currently active scene from the beginning
